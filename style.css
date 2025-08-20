@@ -1,0 +1,22 @@
+/* Responsive for Mobile Phones */
+@media (max-width: 932px) {
+  .container {
+    width: 100%;
+    padding-top: 1.5rem;
+  }
+  .h1 {
+    font-size: 1.5rem;
+  }
+
+  .col-4,
+  .col-8 {
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 20px;
+    color: darkgrey;
+  }
+
+  table {
+    font-size: 1rem;
+  }
+}
